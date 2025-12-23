@@ -1,0 +1,53 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Custom styles */
+.bg-blue-900 {
+  background-color: #1e3c72;
+}
+
+.bg-blue-800 {
+  background-color: #2a5298;
+}
+
+.text-yellow-300 {
+  color: #f8d56b;
+}
+
+.bg-yellow-400 {
+  background-color: #f8d56b;
+}
+
+.hover\:bg-yellow-300:hover {
+  background-color: #f5c84d;
+}
+
+/* Animation */
+.transition {
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3c72;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a5298;
+}
